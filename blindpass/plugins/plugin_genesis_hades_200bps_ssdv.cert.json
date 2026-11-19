@@ -1,0 +1,56 @@
+{
+  "passed_all_gates": true,
+  "plugin_meta": {
+    "name": "AMSAT_EA_GENESIS_HADES_200bps_FSK_SSDV_RS_CRC32",
+    "modulation": "2-FSK USB Audio Subcarrier (f1 ~ 1990 Hz, sep ~ 1640 Hz, 200.0 bps)",
+    "baud_bps": 200,
+    "sync_word_hex": "55555566",
+    "whitening": "None (unscrambled SSDV JPEG MCU stream)",
+    "crc": "CCSDS RS(255,223) zero-syndrome (t=16B) + inner IEEE CRC-32",
+    "allows_error_correction": true
+  },
+  "gate1_passed": true,
+  "gate1_verified_frame_count": 4,
+  "gate1_frames": [
+    {
+      "sha256": "4325641cd24e0aa518381da3f4b6173c959e9a100aa3148aee2457040e30b0fd",
+      "raw_bit_span": [
+        41992,
+        44040
+      ],
+      "integrity_type": "RS(255,223)+CRC-32"
+    },
+    {
+      "sha256": "33c4002d01b6544f16054a6316adefa849026be2f0c9c197a352c4acabdca1b7",
+      "raw_bit_span": [
+        44160,
+        46208
+      ],
+      "integrity_type": "RS(255,223)+CRC-32"
+    },
+    {
+      "sha256": "527e906f5bba7486b9d9c5f07b9e8abc8e4f9222d1e7d014392cb8aca73bd6e7",
+      "raw_bit_span": [
+        46328,
+        48376
+      ],
+      "integrity_type": "RS(255,223)+CRC-32"
+    },
+    {
+      "sha256": "46f1dc1debf331b11e3140a0e97216961cdf5a11278e53c69b55c9cb8ee0cf37",
+      "raw_bit_span": [
+        48496,
+        50544
+      ],
+      "integrity_type": "RS(255,223)+CRC-32"
+    }
+  ],
+  "gate2_passed": true,
+  "gate2_perm_trials": 500,
+  "gate2_rand_trials": 500,
+  "gate2_false_positives": 0,
+  "gate2_empirical_p_upper_bound": 0.000999,
+  "gate3_passed": true,
+  "gate3_mutation_trials": 64,
+  "gate3_corruption_rejection_rate": 1.0
+}

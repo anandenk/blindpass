@@ -1,0 +1,104 @@
+{
+  "passed_all_gates": true,
+  "plugin_meta": {
+    "name": "PLAN_S_CONNECTA_1200bps_BurstEye_G3RUH_AX25",
+    "modulation": "GFSK FM-Discriminator Baseband (1200.0 bps sub-burst eye-lock inside 4800-baud passband)",
+    "baud_bps": 1200,
+    "sync_word_hex": "7e",
+    "whitening": "G3RUH multiplicative scrambler (1 + x^12 + x^17) + NRZI",
+    "crc": "CRC-16-CCITT (reflected poly=0x8408, init=0xFFFF, residue=0xF0B8)",
+    "allows_error_correction": false
+  },
+  "gate1_passed": true,
+  "gate1_verified_frame_count": 10,
+  "gate1_frames": [
+    {
+      "sha256": "175b34a3fc3643d5f46f291109083419ab8f290168d51143915ebbbb701eddf1",
+      "raw_bit_span": [
+        2636,
+        3405
+      ],
+      "integrity_type": "CRC-16-CCITT (G3RUH AX.25 FCS)"
+    },
+    {
+      "sha256": "e84c89214a531aea16bddf10784843727361f7e34c084a4c68af163879d3c2f0",
+      "raw_bit_span": [
+        3708,
+        4065
+      ],
+      "integrity_type": "CRC-16-CCITT (G3RUH AX.25 FCS)"
+    },
+    {
+      "sha256": "60b4e456a1c5ea8351b4f03fd642dd0fb068e38c0bc75054ed2dce730208842c",
+      "raw_bit_span": [
+        4355,
+        5122
+      ],
+      "integrity_type": "CRC-16-CCITT (G3RUH AX.25 FCS)"
+    },
+    {
+      "sha256": "f1f4a087fdc6126a2da744609dd7b260c55ee87c5a71782930859155f071613c",
+      "raw_bit_span": [
+        5426,
+        5894
+      ],
+      "integrity_type": "CRC-16-CCITT (G3RUH AX.25 FCS)"
+    },
+    {
+      "sha256": "1c6dd774e4c6aa1689730fb0b7f69ba8f0e28e1f0c23265cbc663243a0b6af23",
+      "raw_bit_span": [
+        8856,
+        9626
+      ],
+      "integrity_type": "CRC-16-CCITT (G3RUH AX.25 FCS)"
+    },
+    {
+      "sha256": "0cb684302b74b355afa48c71bcdd12da4d698a508b5ef2b08ef6fd2964b264a8",
+      "raw_bit_span": [
+        9943,
+        10305
+      ],
+      "integrity_type": "CRC-16-CCITT (G3RUH AX.25 FCS)"
+    },
+    {
+      "sha256": "b4b7cf83573f4bba63ca53cc48dab88b0548b3411fe191788687304f6df4b290",
+      "raw_bit_span": [
+        10629,
+        11396
+      ],
+      "integrity_type": "CRC-16-CCITT (G3RUH AX.25 FCS)"
+    },
+    {
+      "sha256": "d7b34bfb2b0e652fd361dba2e0c830d005d87ae67a2d953c155560e2b41c676a",
+      "raw_bit_span": [
+        11688,
+        12156
+      ],
+      "integrity_type": "CRC-16-CCITT (G3RUH AX.25 FCS)"
+    },
+    {
+      "sha256": "449b0d1255044f3b599e5fd600b43120dc672603670f4c9b62d38ab732e00f60",
+      "raw_bit_span": [
+        12476,
+        13239
+      ],
+      "integrity_type": "CRC-16-CCITT (G3RUH AX.25 FCS)"
+    },
+    {
+      "sha256": "f0a24b0a57fb6b36295fe933a385c876f270d32c4a84f369902fc4952ee2cdc5",
+      "raw_bit_span": [
+        13537,
+        13836
+      ],
+      "integrity_type": "CRC-16-CCITT (G3RUH AX.25 FCS)"
+    }
+  ],
+  "gate2_passed": true,
+  "gate2_perm_trials": 500,
+  "gate2_rand_trials": 500,
+  "gate2_false_positives": 0,
+  "gate2_empirical_p_upper_bound": 0.000999,
+  "gate3_passed": true,
+  "gate3_mutation_trials": 320,
+  "gate3_corruption_rejection_rate": 1.0
+}

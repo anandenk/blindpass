@@ -1,0 +1,200 @@
+{
+  "passed_all_gates": true,
+  "plugin_meta": {
+    "name": "ORBCOMM_OG2_4800bps_FM_SDPSK_Duality_Fletcher16",
+    "modulation": "SDPSK \u00b1\u03c0/2 4800 bps Demodulated via NBFM Discriminator Duality (d\u03c6/dt \u2261 MSK)",
+    "baud_bps": 4800,
+    "sync_word_hex": "65a8f9",
+    "whitening": "None (LSB-first 12-byte/24-byte packet blocks)",
+    "crc": "Multi-block 16-bit mod-256 Fletcher-16 (`s1 == 0, s2 == 0` on every constituent packet)",
+    "allows_error_correction": false
+  },
+  "gate1_passed": true,
+  "gate1_verified_frame_count": 22,
+  "gate1_frames": [
+    {
+      "sha256": "d7977e3a024197a8f43436c7b496869a09d72b41fea5a7e4b0538f8583f07747",
+      "raw_bit_span": [
+        28904,
+        30344
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "d77676268ee2714b84e1096160432ddca2abec037a50fe297c8d9a8e7308629c",
+      "raw_bit_span": [
+        57704,
+        58088
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "0961257065126543016decd1bd918ae7b6ae091d8a0efac3c9cc66d7b51c2fd9",
+      "raw_bit_span": [
+        86504,
+        86888
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "7178fd79f0b8b1bfb86ca59a6a8449304be7c97f5708c5c1a612fc15d93e14af",
+      "raw_bit_span": [
+        96104,
+        97448
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "39cbf026dfc4cb3aa35335b9ab8861ec33bd473ec83d9c59559ac2f026b27a77",
+      "raw_bit_span": [
+        110504,
+        110888
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "a038917073d28fb5b418b3c505a30f9e49a2660f8320023c797ffb5cb7366c1f",
+      "raw_bit_span": [
+        153708,
+        156108
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "94cad57a7cc761622ccb05acaa67236cc02bc151abd01c8da6e879588bf670dc",
+      "raw_bit_span": [
+        163308,
+        164844
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "7c4ffb0a5faaa98c967b7a70fd987f6c5bd7f622d916fb4b31654c961916265b",
+      "raw_bit_span": [
+        177708,
+        178092
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "e4ccf45753ca0895e68a030c829120757c7d9a99001f3d9247666398a930982d",
+      "raw_bit_span": [
+        182508,
+        186252
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "2f05b6635cbf7012f10954f79889360351c1e01109c58abea692c2d70e407ef9",
+      "raw_bit_span": [
+        201708,
+        202092
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "b6f28fa7e8e705b2f9ef7e3dcc1bfadb7384db98f954432841c8af933ecb969d",
+      "raw_bit_span": [
+        211308,
+        215052
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "e6704f922d51f833d3ed6a9d86db299e529205d314e3b19d1bb8be567845e582",
+      "raw_bit_span": [
+        230508,
+        231276
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "657308fd60b3ec68752a2dcf8cfa8a55cb2dce7fc94a52a32de8ac1456c2ffc5",
+      "raw_bit_span": [
+        240108,
+        240492
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "7364db3ea66848ca5ada9e47fb08718f337a8879eebcb93c148a9fa7db650421",
+      "raw_bit_span": [
+        249708,
+        250956
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "dfde290f28b36f8705385bf60a70348d295a13f7d3624d6aacf0de65a96f9178",
+      "raw_bit_span": [
+        254508,
+        255756
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "c03350c62f853dfd00ac5f8836620fffc05634ad3dc5e3761d992dcb1c99e7d4",
+      "raw_bit_span": [
+        259308,
+        262284
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "8207585e3626cb772140adba4206f0b0caa56f5e2c16cd037831f853dcfe6261",
+      "raw_bit_span": [
+        273708,
+        274092
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "07b5823f0c9f0ba9ba67d675df147a42e595da072a800f7c5bf9a1c76a320770",
+      "raw_bit_span": [
+        278508,
+        279468
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "e1a0962c4199a9eed49576ae39b9c996f21bb55d0ebb98f47af04cc579672e1a",
+      "raw_bit_span": [
+        292908,
+        296460
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "a9151f2fa0fa6f69036830c9ad2c0fa5f56ff4e93fa3fc8d31f80dceb71d76ea",
+      "raw_bit_span": [
+        297708,
+        298764
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "1373b0c42181437f89fcf614e545af0513cbe582dde86ece6f9dc4c4207773f7",
+      "raw_bit_span": [
+        312108,
+        313260
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    },
+    {
+      "sha256": "b9f8d17ead0a4c4657ccf6db2b8c225c8a49e366d21bdcb55fff5f6460963e4a",
+      "raw_bit_span": [
+        316908,
+        320652
+      ],
+      "integrity_type": "Multi-Packet ORBCOMM Fletcher-16 (mod 256)"
+    }
+  ],
+  "gate2_passed": true,
+  "gate2_perm_trials": 500,
+  "gate2_rand_trials": 500,
+  "gate2_false_positives": 0,
+  "gate2_empirical_p_upper_bound": 0.000999,
+  "gate3_passed": true,
+  "gate3_mutation_trials": 704,
+  "gate3_corruption_rejection_rate": 1.0
+}

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A message from space · BlindPass</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/explorer.css">
+  <script type="module" src="/explorer.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 16v5h16v-5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 12 7-12 7z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="shell top-bar">
+      <div class="wordmark"><img src="/favicon.svg" width="34" height="34" alt=""><span>BlindPass</span><span class="brand-detail">Pass Explorer</span></div>
+      <button type="button" class="button upload-button" id="upload-button"><svg><use href="#i-upload"/></svg> Open recording</button>
+      <input type="file" id="upload" accept=".wav,.ogg" hidden>
+    </div>
+  </header>
+
+  <main class="shell" id="main">
+    <section class="masthead" aria-labelledby="title">
+      <div>
+        <div class="mission-id"><span></span> FUNcube-1 satellite</div>
+        <h1 id="title">A message from space</h1>
+        <p class="subtitle">FUNcube-1 is a small satellite that sends radio messages about how it’s doing. Hear what a station on Earth recorded, then see the readings BlindPass recovered from that sound.</p>
+      </div>
+      <div class="pass-control">
+        <label for="passes">Choose a recording</label>
+        <div class="select-wrap"><select id="passes" disabled><option>Loading recordings…</option></select><svg><use href="#i-chevron"/></svg></div>
+        <div class="pass-meta"><span id="pass-station"></span><a id="pass-source" href="/" target="_blank" rel="noopener" hidden>Original recording <svg aria-hidden="true"><use href="#i-link"/></svg></a></div>
+      </div>
+    </section>
+
+    <div class="message" id="message" role="status" aria-live="polite" hidden></div>
+    <section class="guide" aria-labelledby="guide-title">
+      <div class="guide-intro">
+        <div>
+          <h2 id="guide-title">Messages in this recording</h2>
+          <p id="guide-story">BlindPass looks for short bursts of sound that carry a message, then translates each burst into data.</p>
+        </div>
+        <div class="message-picker">
+          <label for="message-select">Choose a message</label>
+          <div class="message-picker-controls">
+            <button type="button" id="message-prev" class="button" aria-label="Previous message" disabled>Previous</button>
+            <div class="select-wrap"><select id="message-select" disabled><option>Waiting for a recording</option></select><svg aria-hidden="true"><use href="#i-chevron"/></svg></div>
+            <button type="button" id="message-next" class="button" aria-label="Next message" disabled>Next</button>
+          </div>
+        </div>
+      </div>
+      <div class="guide-steps">
+        <div class="guide-step">
+          <div><span class="step-number" aria-hidden="true">1</span><h3>Hear the radio</h3></div>
+          <p id="guide-listen">Listen for a short buzz. That sound carries the data.</p>
+          <button type="button" id="guide-play" class="button" disabled><svg aria-hidden="true"><use id="guide-play-icon" href="#i-play"/></svg><span id="guide-play-text">Listen to this message</span></button>
+        </div>
+        <div class="guide-step">
+          <div><span class="step-number" aria-hidden="true">2</span><h3>Read the message</h3></div>
+          <p id="guide-reading">A message can contain battery, temperature, or solar panel readings.</p>
+          <button type="button" id="guide-read" class="button" disabled>See the readings <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+        <div class="guide-step">
+          <div><span class="step-number" aria-hidden="true">3</span><h3>Check the result</h3></div>
+          <p id="guide-verification">See what evidence supports the decoded message.</p>
+          <button type="button" id="guide-verify" class="button" disabled>See how we checked <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section class="comparison" id="comparison" tabindex="-1" aria-label="Receiver comparison" hidden>
+      <div><strong>What changed when we improved BlindPass?</strong><small id="compare-reference"></small></div>
+      <div class="segment" aria-label="Choose a version of BlindPass">
+        <button type="button" id="show-frozen" aria-pressed="false"><span>Older version</span> <b id="frozen-count"></b></button>
+        <button type="button" id="show-current" aria-pressed="true"><span>Current version</span> <b id="current-count"></b></button>
+      </div>
+    </section>
+
+    <div class="workbench" id="workbench" aria-busy="true">
+      <section class="signal" aria-labelledby="signal-title">
+        <header class="section-bar">
+          <div><h2 id="signal-title" tabindex="-1">The recording, in sound and color</h2><p>Left to right is time. Higher up means higher pitch.</p></div>
+          <div class="chart-tools">
+            <button id="carrier" type="button" class="button chip" aria-pressed="true" title="Show or hide the estimated pitch of the satellite signal"><span class="carrier-key"></span> Signal pitch</button>
+            <div class="zoom-tools" aria-label="Time zoom">
+              <button id="zoom-out" type="button" class="icon-button" aria-label="Zoom out in time" title="Zoom out in time"><svg><use href="#i-minus"/></svg></button>
+              <button id="zoom-in" type="button" class="icon-button" aria-label="Zoom in in time" title="Zoom in in time"><svg><use href="#i-plus"/></svg></button>
+              <button id="reset-view" type="button" class="button reset" title="Show the full recording">Full view</button>
+            </div>
+          </div>
+        </header>
+        <div class="plot-frame">
+          <canvas id="waterfall" role="img" aria-label="Heat map of the recording" aria-describedby="chart-help"></canvas>
+          <div id="plot-placeholder" class="plot-placeholder">Loading recording…</div>
+          <div id="plot-tip" class="plot-tip" hidden></div>
+        </div>
+        <div class="transport">
+          <button id="play" type="button" class="play icon-button" aria-label="Play recording" title="Play or pause recording"><svg><use id="play-icon" href="#i-play"/></svg></button>
+          <span class="time" id="play-time">00:00.0</span>
+          <input type="range" id="seek" min="0" max="0" step="0.05" value="0" aria-label="Playback position">
+          <span class="time" id="total-time">00:00.0</span>
+          <audio id="audio" preload="metadata"></audio>
+        </div>
+        <div class="legend">
+          <div class="legend-tags"><span><i class="legend-mark packet-key"></i> Recovered message</span><span><i class="legend-mark edge-key"></i> Partly recorded message</span></div>
+          <span class="power-key"><span id="db-low"></span><i></i><span id="db-high"></span> <abbr title="Power relative to audio normalized to unit standard deviation">dB relative</abbr></span>
+        </div>
+        <p class="chart-help" id="chart-help">Brighter colors mean stronger sound. Select a dot above the sound to read that message, or use the message list below.</p>
+      </section>
+
+      <aside class="inspector" aria-labelledby="packet-title">
+        <header class="section-bar inspector-header">
+          <div><h2 id="packet-title" tabindex="-1">What the satellite sent</h2><p id="packet-total">Waiting for a recording</p></div>
+          <div class="inspector-nav" id="inspector-nav" role="group" aria-label="Browse readings" hidden>
+            <button type="button" id="inspector-prev" class="icon-button" aria-label="Previous message" disabled><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+            <span id="packet-index" class="packet-index" aria-live="polite"></span>
+            <button type="button" id="inspector-next" class="icon-button" aria-label="Next message" disabled><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+          </div>
+        </header>
+        <div id="packet-empty" class="inspector-empty">Open a recording to read the satellite’s messages.</div>
+        <div id="packet-detail" hidden>
+          <div class="packet-body">
+            <div class="packet-heading"><strong id="packet-name"></strong><span id="packet-position"></span></div>
+            <p id="reading-empty" class="reading-empty" hidden>This message contains data, but there are no readings to display here. You can see the original data under Technical details.</p>
+            <dl id="telemetry-fields" class="readings"></dl>
+            <p class="capture-heading">How much of the message was recorded?</p>
+            <div class="frame-visual" id="frame-visual" role="img" aria-label="Observed and missing parts of the frame">
+              <span class="missing" id="frame-leading"></span><span class="observed" id="frame-observed"></span><span class="missing" id="frame-trailing"></span>
+            </div>
+            <div class="frame-label"><span id="frame-capture"></span><span id="frame-total"></span></div>
+            <p class="edge-note" id="edge-note" hidden></p>
+            <div class="packet-actions"><button type="button" id="focus" class="button">Find it on the chart <svg aria-hidden="true"><use href="#i-arrow"/></svg></button><button type="button" id="play-burst" class="button"><svg aria-hidden="true"><use id="burst-play-icon" href="#i-play"/></svg><span id="burst-play-text">Play this message</span></button></div>
+          </div>
+          <section class="evidence" aria-labelledby="evidence-title"><h3 id="evidence-title" tabindex="-1">How do we know it’s right?</h3><div id="evidence-summary"></div><div id="evidence-links"></div></section>
+          <details id="technical" class="inspector-disclosure">
+            <summary>Technical details <span>AO-73</span></summary>
+            <p class="technical-intro">NORAD 39444 · 1,200 baud DBPSK · Viterbi + Reed–Solomon</p>
+            <dl class="technical-data">
+              <dt>Audio IF range</dt><dd id="audio-if"></dd>
+              <dt>Frame time</dt><dd id="frame-time"></dd>
+              <dt>Observed symbols</dt><dd id="observed-symbols"></dd>
+              <dt>Missing at start / end</dt><dd id="missing-symbols"></dd>
+              <dt>Sync errors</dt><dd id="sync-errors"></dd>
+              <dt>Reed–Solomon bytes corrected</dt><dd id="rs-corrected"></dd>
+              <dt id="frame-type-label" hidden>Frame type</dt><dd id="frame-type" hidden></dd>
+              <dt id="battery-raw-label" hidden>Battery (mV)</dt><dd id="battery-raw" hidden></dd>
+              <dt id="solar-raw-label" hidden>Solar panels (mV)</dt><dd id="solar-raw" hidden></dd>
+              <dt>Evidence sources</dt><dd id="technical-evidence"></dd>
+            </dl>
+            <details id="packet-bytes" class="inspector-disclosure"><summary>Raw message <span>256 B · HEX</span></summary><pre id="hex"></pre><div id="hash" class="hash"></div></details>
+          </details>
+        </div>
+      </aside>
+    </div>
+
+    <section class="records" aria-labelledby="list-title">
+      <div class="records-heading"><div><h2 id="list-title">All recovered messages</h2><p id="record-stats">Choose a message to read it and find it on the chart.</p></div><button type="button" id="compare-link" class="button" hidden>See what improved <svg aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+      <div class="record-scroll"><table><thead><tr><th scope="col">Message</th><th scope="col">When it started</th><th scope="col">How it was checked</th></tr></thead><tbody id="packet-rows"></tbody></table><p id="list-empty" class="list-empty">Loading messages…</p></div>
+    </section>
+
+    <footer><span>BlindPass / FUNcube-1 receiver</span><span>Local analysis · WAV or Ogg</span></footer>
+  </main>
+
+  <div id="drop-target" class="drop-target" hidden>
+    <div><svg aria-hidden="true"><use href="#i-upload"/></svg><strong>Drop a recording</strong><span>WAV or Ogg · decoded locally</span></div>
+  </div>
+
+  <dialog id="match-dialog" aria-labelledby="match-heading">
+    <div class="dialog-heading"><h2 id="match-heading">The messages match</h2><form method="dialog"><button class="button" autofocus>Close</button></form></div>
+    <div class="match-result"><svg aria-hidden="true"><use href="#i-check"/></svg><strong>256 of 256 bytes match exactly</strong></div>
+    <p class="dialog-meta" id="match-description"></p>
+    <a id="match-source" href="/" target="_blank" rel="noopener"></a>
+    <details id="match-bytes" class="match-bytes">
+      <summary>Show the messages side by side</summary>
+      <div class="dialog-grid">
+        <section><h3>What BlindPass recovered</h3><pre id="blindpass-bytes"></pre></section>
+        <section><h3>What the station published</h3><pre id="station-bytes"></pre></section>
+      </div>
+      <div class="hash" id="match-hash"></div>
+    </details>
+  </dialog>
+</body>
+</html>

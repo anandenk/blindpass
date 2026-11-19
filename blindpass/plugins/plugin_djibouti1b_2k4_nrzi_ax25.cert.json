@@ -1,0 +1,48 @@
+{
+  "passed_all_gates": true,
+  "plugin_meta": {
+    "name": "GMSK_2400bps_BurstEyeLock_NRZI_AX25_UI",
+    "modulation": "GMSK FM-Discriminator Baseband (2400.0 bps burst eye-lock, unscrambled NRZI)",
+    "baud_bps": 2400,
+    "sync_word_hex": "7e",
+    "whitening": "None (unscrambled NRZI HDLC bit-stuffed)",
+    "crc": "CRC-16-CCITT (reflected poly=0x8408, init=0xFFFF, raw residue=0xF0B8 / ~0x0F47)",
+    "allows_error_correction": false
+  },
+  "gate1_passed": true,
+  "gate1_verified_frame_count": 3,
+  "gate1_frames": [
+    {
+      "sha256": "2632e1f46881cd278bd93496041e1b14489f01653e8f9913b9d5c293b45b10f6",
+      "raw_bit_span": [
+        10813,
+        12106
+      ],
+      "integrity_type": "CRC-16-CCITT (AX.25 FCS)"
+    },
+    {
+      "sha256": "4b3063b18c94f68cbe451339ebb6ae4f9c1dc4219e2a25c4a3423cc4743d7ce0",
+      "raw_bit_span": [
+        22703,
+        23992
+      ],
+      "integrity_type": "CRC-16-CCITT (AX.25 FCS)"
+    },
+    {
+      "sha256": "ab76d4dc608746682e8d8858f03201ce34f25cf09d24a024f0b4f03e725befdc",
+      "raw_bit_span": [
+        34702,
+        35995
+      ],
+      "integrity_type": "CRC-16-CCITT (AX.25 FCS)"
+    }
+  ],
+  "gate2_passed": true,
+  "gate2_perm_trials": 500,
+  "gate2_rand_trials": 500,
+  "gate2_false_positives": 0,
+  "gate2_empirical_p_upper_bound": 0.000999,
+  "gate3_passed": true,
+  "gate3_mutation_trials": 96,
+  "gate3_corruption_rejection_rate": 1.0
+}

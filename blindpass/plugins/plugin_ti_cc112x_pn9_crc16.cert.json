@@ -1,0 +1,40 @@
+{
+  "passed_all_gates": true,
+  "plugin_meta": {
+    "name": "TI_CC11xx_9k6_FSK_PN9_CRC16_CSP",
+    "modulation": "2-FSK/GMSK (FM discriminator baseband)",
+    "baud_bps": 9600,
+    "sync_word_hex": "352e352e",
+    "whitening": "TI-CC11xx-PN9 (x^9 + x^5 + 1, init=0x1FF)",
+    "crc": "CRC-16-CC1101 (poly=0x8005, init=0xFFFF, big-endian)",
+    "allows_error_correction": false
+  },
+  "gate1_passed": true,
+  "gate1_verified_frame_count": 2,
+  "gate1_frames": [
+    {
+      "sha256": "bf7c3daf3ac986592920caa49874fbf9771bbea642895c0fbfdb942feb616093",
+      "raw_bit_span": [
+        10975,
+        11935
+      ],
+      "integrity_type": "CRC-16-CC1101"
+    },
+    {
+      "sha256": "08a74cb32607f65e78a47c232fb655c265de6197673f96aadf7f1d2a15a220c4",
+      "raw_bit_span": [
+        20858,
+        21818
+      ],
+      "integrity_type": "CRC-16-CC1101"
+    }
+  ],
+  "gate2_passed": true,
+  "gate2_perm_trials": 500,
+  "gate2_rand_trials": 500,
+  "gate2_false_positives": 0,
+  "gate2_empirical_p_upper_bound": 0.000999,
+  "gate3_passed": true,
+  "gate3_mutation_trials": 64,
+  "gate3_corruption_rejection_rate": 1.0
+}

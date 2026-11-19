@@ -1,0 +1,32 @@
+{
+  "passed_all_gates": true,
+  "plugin_meta": {
+    "name": "GFSK_9600bps_OffTLE_BurstEyeLock_G3RUH_AX25",
+    "modulation": "GFSK FM-Discriminator Baseband (9600.0 bps tight-LPF burst eye-lock, NRZI + G3RUH)",
+    "baud_bps": 9600,
+    "sync_word_hex": "7e",
+    "whitening": "G3RUH multiplicative scrambler (1 + x^12 + x^17) over NRZI",
+    "crc": "CRC-16-CCITT (reflected poly=0x8408, init=0xFFFF, raw residue=0xF0B8 / ~0x0F47)",
+    "allows_error_correction": false
+  },
+  "gate1_passed": true,
+  "gate1_verified_frame_count": 1,
+  "gate1_frames": [
+    {
+      "sha256": "ec42d27d49c004f29cb64a5b115672807a80dd142551b6fb856c542f7f11acfa",
+      "raw_bit_span": [
+        73300,
+        73767
+      ],
+      "integrity_type": "CRC-16-CCITT (G3RUH AX.25 FCS)"
+    }
+  ],
+  "gate2_passed": true,
+  "gate2_perm_trials": 500,
+  "gate2_rand_trials": 500,
+  "gate2_false_positives": 0,
+  "gate2_empirical_p_upper_bound": 0.000999,
+  "gate3_passed": true,
+  "gate3_mutation_trials": 32,
+  "gate3_corruption_rejection_rate": 1.0
+}

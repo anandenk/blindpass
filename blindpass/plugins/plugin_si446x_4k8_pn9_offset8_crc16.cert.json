@@ -1,0 +1,96 @@
+{
+  "passed_all_gates": true,
+  "plugin_meta": {
+    "name": "Si446x_4800bps_FSK_PN9_CRC16IBM",
+    "modulation": "FSK/GFSK (FM discriminator baseband NRZ)",
+    "baud_bps": 4800,
+    "sync_word_hex": "2dd4",
+    "whitening": "PN9 (x^9 + x^5 + 1, seed 0x1FF offset 8 bits / 0x10F, MSB-first)",
+    "crc": "CRC-16-IBM (poly=0x8005, init=0xFFFF, ref_in=False, ref_out=False, xor_out=0x0000, big-endian)",
+    "allows_error_correction": false
+  },
+  "gate1_passed": true,
+  "gate1_verified_frame_count": 9,
+  "gate1_frames": [
+    {
+      "sha256": "567c22d2efe63e4d07d998497a053fee6cc1816d7cd0fefe5b0eda4e292a857e",
+      "raw_bit_span": [
+        372,
+        684
+      ],
+      "integrity_type": "CRC-16-IBM"
+    },
+    {
+      "sha256": "09e55e9bd0f8ca5d082ad638464bf7f8392a686c9e9d40768a5550a172e7faa1",
+      "raw_bit_span": [
+        828,
+        1140
+      ],
+      "integrity_type": "CRC-16-IBM"
+    },
+    {
+      "sha256": "cc91f02e918b7e4e34bc1c7911eef38e3b66721015de64d158c9295f06abee1b",
+      "raw_bit_span": [
+        1285,
+        1597
+      ],
+      "integrity_type": "CRC-16-IBM"
+    },
+    {
+      "sha256": "edb778e86657e20568523207cbe2d21b19be2743e4d5d71d248dc31129e252dd",
+      "raw_bit_span": [
+        1740,
+        2052
+      ],
+      "integrity_type": "CRC-16-IBM"
+    },
+    {
+      "sha256": "7683cf18373906bea978ab21567a6fadde41b5c58e8b30cb279d0c8803464907",
+      "raw_bit_span": [
+        2197,
+        2509
+      ],
+      "integrity_type": "CRC-16-IBM"
+    },
+    {
+      "sha256": "f49a5ab1cf07dbfff12de5a2d0c52d3f4c378f385bb5b3197a19ea77d98b4473",
+      "raw_bit_span": [
+        2652,
+        2964
+      ],
+      "integrity_type": "CRC-16-IBM"
+    },
+    {
+      "sha256": "aebe0616f7db72a23f24222fd7c000e0d3b448cabd0236edcf84fd7e3de2d5bb",
+      "raw_bit_span": [
+        3118,
+        3430
+      ],
+      "integrity_type": "CRC-16-IBM"
+    },
+    {
+      "sha256": "79b19ffc42eae1fe28e9e231bb056b2235ec7bc95b7eecc6c0bcb911c255b7ca",
+      "raw_bit_span": [
+        3574,
+        3886
+      ],
+      "integrity_type": "CRC-16-IBM"
+    },
+    {
+      "sha256": "9c1026b70cf464dbd83481bea11261d83cd5be6aa90edfba5a4d28bdde6bd483",
+      "raw_bit_span": [
+        4031,
+        4343
+      ],
+      "integrity_type": "CRC-16-IBM"
+    }
+  ],
+  "gate2_passed": true,
+  "gate2_perm_trials": 500,
+  "gate2_rand_trials": 500,
+  "gate2_false_positives": 0,
+  "gate2_empirical_p_upper_bound": 0.000999,
+  "gate3_passed": true,
+  "gate3_mutation_trials": 288,
+  "gate3_corruption_rejection_rate": 1.0
+}

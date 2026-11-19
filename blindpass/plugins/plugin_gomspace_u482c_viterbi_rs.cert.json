@@ -1,0 +1,568 @@
+{
+  "passed_all_gates": true,
+  "plugin_meta": {
+    "name": "GomSpace_U482C_Golay24_Viterbi_CCSDS_RS255_223",
+    "modulation": "MSK / Subcarrier AFSK (4800 bps, fc=3600Hz)",
+    "baud_bps": 4800,
+    "sync_word_hex": "c3aa6655",
+    "whitening": "CCSDS 131.0-B-3 255-byte additive",
+    "crc": "Golay(24,12) + Terminated K=7 Viterbi + Shortened RS(255,223) zero-syndrome",
+    "allows_error_correction": true
+  },
+  "gate1_passed": true,
+  "gate1_verified_frame_count": 68,
+  "gate1_frames": [
+    {
+      "sha256": "c81a54c2bd1c061b8b1506b01716e405c84a1ce97bbabe93d456607540c59559",
+      "raw_bit_span": [
+        13386,
+        13778
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "0d46fdb979a7450c51e9828dc9c62bec5e593c65bbfee0abc77b5fccb4b60ea5",
+      "raw_bit_span": [
+        13778,
+        14290
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "12d2b6be712dfebb9aa9e68362f5d62d14c67504004b6b732098a89195e385c7",
+      "raw_bit_span": [
+        14290,
+        16354
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "ab43c9a58f482ce5c3db9df38ec596f13372985f8727fe6e82f8ac2559d45f5f",
+      "raw_bit_span": [
+        16354,
+        18418
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "e6bc18bb2017d73b00abf628e41951d974f3a0c7cafb5e469600714fcccf8b68",
+      "raw_bit_span": [
+        18418,
+        20482
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "c222c11822459f67c4f918ac763a369f713dbc637eae8bb68cfa0c6cf144b785",
+      "raw_bit_span": [
+        20482,
+        22546
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "616a9624619bc2d97e19a1794b1089549c089d10f45c0a04769ee3614ddd746e",
+      "raw_bit_span": [
+        22546,
+        24610
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "37bf5edc0171c132a47298c592fe3fc11e96f0d7ccccaa4c536d6d0e4aa887a8",
+      "raw_bit_span": [
+        24610,
+        26338
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "0ded63c88b3950b85ae96768feca62acd7c18df456502446a23a0c7f0dea38e3",
+      "raw_bit_span": [
+        32985,
+        35049
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "af64b7388cd3664ef140b79001fa486c4fb58cc2fee7771fddbcd22590d8eaa6",
+      "raw_bit_span": [
+        35049,
+        37113
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "06288d7dbae5e92ec8021e5175f3a2b35585acb44b2635eb75c09a0d1d03bd9f",
+      "raw_bit_span": [
+        37113,
+        39177
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "8f4143f2b6f326590680903665d90d15c73029250063c3b4783fcb67893cf67b",
+      "raw_bit_span": [
+        39177,
+        41241
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "e6bd7560d0811a8b6ee73696fc24fe454e6932c5ddc528ddcb4e4851e9eaa5d9",
+      "raw_bit_span": [
+        41241,
+        43305
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "c1e4261cdcf84b74770dc4e884b6c020efc66add07f6820ecb5bc761e54f4abf",
+      "raw_bit_span": [
+        43305,
+        45033
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "c2346c9adca971e951a5a9d355606374896b6f3de3b8f01105a7ed0b77bde3de",
+      "raw_bit_span": [
+        52262,
+        54326
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "8706e6e92b6e6676ec1cdd9be96954efdfd47f081e35eba04e9e34bc331b1c25",
+      "raw_bit_span": [
+        54326,
+        56390
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "f8543ab66e69b507a909e61fa8d1e2e45b9549f2e21394ae56710877426507dd",
+      "raw_bit_span": [
+        56390,
+        58454
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "34ab159b98586000241de98943c718eb60250f5c8d40786808ff4a02d0ae7400",
+      "raw_bit_span": [
+        58454,
+        60518
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "3a07e9d8c336343436fc2fb0ddf73b2869dcdf171a3ca91b49aa9f8a5c52222f",
+      "raw_bit_span": [
+        60518,
+        62582
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "8dc970526174702995cd1a71788c964760515d61ed4bb56573df72c9946434a6",
+      "raw_bit_span": [
+        62582,
+        64310
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "84baa570efacb597688acdf72290ff683dc87cd0ab59645b7bd7ad06eb863227",
+      "raw_bit_span": [
+        71536,
+        73600
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "7cb10a64f8717bffcbba0fd713a51da5feaf9e02a58bfd7bb8ae1e57c623b58f",
+      "raw_bit_span": [
+        73600,
+        75664
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "2e24ff0830ba16b80ffb06db5bba2b5c17533ddb7e6e3423c71fc759ffb4dbf4",
+      "raw_bit_span": [
+        75664,
+        77728
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "47499de7789ec3a13dae70d5392ce3700c7aab45363213d0e4e4ea5d69646fce",
+      "raw_bit_span": [
+        77728,
+        79792
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "64bfe31d4ebc24ebb3233e45ddc2f17548bbb1dc02ab2fe292f6a898994bc2df",
+      "raw_bit_span": [
+        79792,
+        81856
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "e02501583f1aeeaee3011c13633ad15df006cc5fc4a13542a3683d3143c3fd4f",
+      "raw_bit_span": [
+        81856,
+        83584
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "a0669359c412a2027fe666734092735450048a676ac1af287e2bde1f7415a2e6",
+      "raw_bit_span": [
+        90792,
+        92856
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "353971c52d3b49f493f89268baba42a0e377671a636b2839a4229a17620e97dc",
+      "raw_bit_span": [
+        92856,
+        94920
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "adc0385e866e0e358ad31914eb3ffa5d5409cfc5183f4c02ab04d9517123929c",
+      "raw_bit_span": [
+        94920,
+        96984
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "5f2c79a364dd5e1409179038794e24fca90916a7f3a0b9ff0cd72a199039a71a",
+      "raw_bit_span": [
+        96984,
+        99048
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "7597210dfe52b3507b847180e50a50074ee95144519341d6857e4819f5b390c9",
+      "raw_bit_span": [
+        99048,
+        101112
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "9f05608424deedfb87116a81c30c7754722fb38655a381739e93475116f660a9",
+      "raw_bit_span": [
+        101112,
+        102840
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "0d1e7abc1048f8247c1f215d1c6d053190a5a03258fddca99cbdd0f8e3fc0777",
+      "raw_bit_span": [
+        110027,
+        112091
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "5f0ff8ac5ff0815e84234002c60f64ff0b311504392547559292d7c0a7a759f2",
+      "raw_bit_span": [
+        112091,
+        114155
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "0bfacf1211d0b47996b6c858be52d24ca6577907641d31f1d7546fb1d7ddd434",
+      "raw_bit_span": [
+        114155,
+        116219
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "017a633da861cce237f0d43a7eaf6af7db6d79b37943b2ed5a8179f75d5dea2f",
+      "raw_bit_span": [
+        116219,
+        118283
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "d7c80d0d70b9fd6686b4efc2c0197c94dc073dd7159c7016cbbe2b765276341e",
+      "raw_bit_span": [
+        118283,
+        120347
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "f35e697754696f3200e8c21f637ae3563c02343e2b941aa51113306586af2b17",
+      "raw_bit_span": [
+        120347,
+        122075
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "1ecd0da66887ba867ea477144c6db7e09e0e68af7504efd4871f9d45c6a05371",
+      "raw_bit_span": [
+        129287,
+        131351
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "c0d34431fe3c8699a3d33f2378f1273388088f2032240c044325654bf8c3be13",
+      "raw_bit_span": [
+        131351,
+        133415
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "98715ecdeaa4dd235ff055176f766cad9aef44e0d2b11bf5f777ee4e4c16a8c7",
+      "raw_bit_span": [
+        133415,
+        135479
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "74304be03c6c01aceaffac1a7a49c0cf191ba1d96bfd3a8d790b61df500576b9",
+      "raw_bit_span": [
+        135479,
+        137543
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "3d74a652aeac0af2941e54456ba40b77114c806314f16f4ba570e75b9588d048",
+      "raw_bit_span": [
+        137543,
+        139607
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "be1f0c59921fbd98a39c6ec784bfb9ff447385452aa7bbfaf795224ee28b66c3",
+      "raw_bit_span": [
+        139607,
+        141335
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "9c2a9722c955be633e97d77d258e5e40755a16c4e0038538ebe71813330aa2f6",
+      "raw_bit_span": [
+        148552,
+        150616
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "a24e14c22d3e3f5b39d81e225a5dccfcb124f4cb0843263c231705a06a18a389",
+      "raw_bit_span": [
+        150616,
+        152680
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "66fd3b945e827b1c13ac0defbbffdc6c1d92ac40e29b00cefbd65dec9fdddb33",
+      "raw_bit_span": [
+        152680,
+        154744
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "a70530bf927f3f4791cdad3788715691c3f3d31c09b63c8e746d96cefcb36bf4",
+      "raw_bit_span": [
+        154744,
+        156808
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "39eb414b6c507ed20bb6a21dc40235bcc2b0b12988307915e2fa58bb6c641398",
+      "raw_bit_span": [
+        156808,
+        158872
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "e59477687608450046f19d67e55b2b4f7e15c6887671bd9747afd1e890a9b0de",
+      "raw_bit_span": [
+        158872,
+        160600
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "b1588d9db63371955afc7329d6994b9e00c4ede754febf728bb3167407ccfb24",
+      "raw_bit_span": [
+        167819,
+        169883
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "c06e69764bd239260c0974dc3b94dff4cecbde4f71fabbf13673531f059a4ae7",
+      "raw_bit_span": [
+        169883,
+        171947
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "405b95bd8cf9b139adbcbec1840b4015af9fb979653e31ccaa1fe9b555f486b8",
+      "raw_bit_span": [
+        171947,
+        174011
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "9b2d9e79d511d8699ca6091ca75f4cb03aed354776ac0554d48bc440dcb9bc47",
+      "raw_bit_span": [
+        174011,
+        176075
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "c58d39463d1396568f7ada86fc7b1d8d86762a8f55e53e8fa306a92da563f267",
+      "raw_bit_span": [
+        176075,
+        178139
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "cf5b0e9a014b45e55bd43b4ea475d4265abed3ae9e10ae58528c9e4a2c967b67",
+      "raw_bit_span": [
+        178139,
+        179867
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "731493d5965014be0f4dae7be718fe797ce3db0beb749d7185b36f46e4cb7259",
+      "raw_bit_span": [
+        187090,
+        189154
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "59380a2d16f9690391ef9666ec0f4033ff385252032d896dbed5b7c302351a12",
+      "raw_bit_span": [
+        189154,
+        191218
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "394e001d2c2398db87962852b8ad5e40da08b7af7ca17f41c0f36319195bd5dd",
+      "raw_bit_span": [
+        191218,
+        193282
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "5d8b9ad72f0884ad4b842dc29eb7dffa396ebd18bce57c5220ee5f7489785f0d",
+      "raw_bit_span": [
+        193282,
+        195346
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "9641f4b2df71b55e792b9ab50cb3d7b882ffa4670d03f11b362117d76531a4fa",
+      "raw_bit_span": [
+        195346,
+        197410
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "825b83609a3bf50f16530a82e2e7183c7b2c5acac99ff1b0d502d3df5a7645f8",
+      "raw_bit_span": [
+        197410,
+        199138
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "ea09c86a3c06413c59f218e576ea90c054119094df3e55a0bea5096c78cf4363",
+      "raw_bit_span": [
+        206346,
+        208410
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "27f5d1bc99398cbffa3f2822050625fbf1cc1bd2b7161c69d4a38989e3dcc933",
+      "raw_bit_span": [
+        208410,
+        210474
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "5cad8e17eab6b18570f5d144945c2c2271f82308ba068f848664e7654c29ebe2",
+      "raw_bit_span": [
+        210474,
+        212538
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "ebde9e40b6942bb2989cd88bbc1a7b4a100d23649b86c6e819e6322c72934f6d",
+      "raw_bit_span": [
+        212538,
+        214602
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "610901e6c121660bc519a810da8f92a6a179c6d339d4688cd39a997138c7c799",
+      "raw_bit_span": [
+        214602,
+        216666
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    },
+    {
+      "sha256": "3c0872770d9fd4e43303dc5f4e316be03716936b6c6c1b57be8b46702a2401ea",
+      "raw_bit_span": [
+        216666,
+        217250
+      ],
+      "integrity_type": "Golay(24,12)+Viterbi(K=7)+RS(255,223)"
+    }
+  ],
+  "gate2_passed": true,
+  "gate2_perm_trials": 500,
+  "gate2_rand_trials": 500,
+  "gate2_false_positives": 0,
+  "gate2_empirical_p_upper_bound": 0.000999,
+  "gate3_passed": true,
+  "gate3_mutation_trials": 1088,
+  "gate3_corruption_rejection_rate": 1.0
+}

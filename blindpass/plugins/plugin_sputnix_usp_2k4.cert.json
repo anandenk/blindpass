@@ -1,0 +1,32 @@
+{
+  "passed_all_gates": true,
+  "plugin_meta": {
+    "name": "SPUTNIX_USP_2400bps_Viterbi_CCSDS_DualRS255_223",
+    "modulation": "GMSK FM-Discriminator Baseband (2400.0 bps, PLS Matched-Phase Slicing)",
+    "baud_bps": 2400,
+    "sync_word_hex": "5072f64b2d90b1f5",
+    "whitening": "CCSDS 255-bit PRNG (x^8 + x^7 + x^5 + x^3 + 1, seed 0xFF)",
+    "crc": "CCSDS Dual-Basis RS(255,223) 32-root zero-syndrome after K=7 r=1/2 Viterbi",
+    "allows_error_correction": true
+  },
+  "gate1_passed": true,
+  "gate1_verified_frame_count": 1,
+  "gate1_frames": [
+    {
+      "sha256": "01f8cd8205c429468f56675c08e8fe03980cf3552b631415c9b4866c61124174",
+      "raw_bit_span": [
+        192,
+        4400
+      ],
+      "integrity_type": "Viterbi(K=7,r=1/2)+CCSDS-Dual-RS(255,223)"
+    }
+  ],
+  "gate2_passed": true,
+  "gate2_perm_trials": 500,
+  "gate2_rand_trials": 500,
+  "gate2_false_positives": 0,
+  "gate2_empirical_p_upper_bound": 0.000999,
+  "gate3_passed": true,
+  "gate3_mutation_trials": 16,
+  "gate3_corruption_rejection_rate": 1.0
+}

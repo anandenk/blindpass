@@ -1,0 +1,144 @@
+{
+  "passed_all_gates": true,
+  "plugin_meta": {
+    "name": "CCSDS_CoherentBPSK_ViterbiK7_RS",
+    "modulation": "Coherent BPSK (9600 bps auto-Doppler Costas)",
+    "baud_bps": 9600,
+    "sync_word_hex": "1acffc1d (convolutional K=7 r=1/2 encoded)",
+    "whitening": "CCSDS 131.0-B-3 255-byte additive",
+    "crc": "CCSDS RS(255,223) & Shortened RS(146,114) 32-root zero-syndrome",
+    "allows_error_correction": true
+  },
+  "gate1_passed": true,
+  "gate1_verified_frame_count": 15,
+  "gate1_frames": [
+    {
+      "sha256": "d8e0f8446fdf17804b4b5af8a4a14b1b6635ab780dc834eabd9c23bde5e396d3",
+      "raw_bit_span": [
+        27011,
+        29423
+      ],
+      "integrity_type": "Viterbi(K=7)+CCSDS+RS(146,114)"
+    },
+    {
+      "sha256": "c672a5bd337a2665c671169496a10d1ce6ca7ff2029214e422c4a95e36123eca",
+      "raw_bit_span": [
+        29411,
+        31823
+      ],
+      "integrity_type": "Viterbi(K=7)+CCSDS+RS(146,114)"
+    },
+    {
+      "sha256": "1e6eab0f509f3a3c7412dcbf1248d23c1f0c051ae1967726b72ecc43b1a73ff6",
+      "raw_bit_span": [
+        31811,
+        34223
+      ],
+      "integrity_type": "Viterbi(K=7)+CCSDS+RS(146,114)"
+    },
+    {
+      "sha256": "447b4cfa3735ba68192c78019d2e12f1380542e9674d0191c23593579e636864",
+      "raw_bit_span": [
+        34211,
+        36623
+      ],
+      "integrity_type": "Viterbi(K=7)+CCSDS+RS(146,114)"
+    },
+    {
+      "sha256": "f825da877961f428586c258fdaf9c95aa4e6a27b38e87df451878b9b05f1c8c5",
+      "raw_bit_span": [
+        36611,
+        39023
+      ],
+      "integrity_type": "Viterbi(K=7)+CCSDS+RS(146,114)"
+    },
+    {
+      "sha256": "ccacdcca8ddb678e999082b65ca194228690025b323e0e181d67ebd032119b10",
+      "raw_bit_span": [
+        39011,
+        41423
+      ],
+      "integrity_type": "Viterbi(K=7)+CCSDS+RS(146,114)"
+    },
+    {
+      "sha256": "4313846a069e1b10c7b66b4bd634d48a4889ad98465631dc853a21231725ab59",
+      "raw_bit_span": [
+        41731,
+        44143
+      ],
+      "integrity_type": "Viterbi(K=7)+CCSDS+RS(146,114)"
+    },
+    {
+      "sha256": "92f2d398c11a0c613f1ba57f4add50679f314221b8f0adbd84d78cf54b4e20f2",
+      "raw_bit_span": [
+        45571,
+        47983
+      ],
+      "integrity_type": "Viterbi(K=7)+CCSDS+RS(146,114)"
+    },
+    {
+      "sha256": "4326057f1a843b5911bc4a8bae2ebef2b4df3c14bd7f6d65c3690d60f010fb01",
+      "raw_bit_span": [
+        49411,
+        51823
+      ],
+      "integrity_type": "Viterbi(K=7)+CCSDS+RS(146,114)"
+    },
+    {
+      "sha256": "993ca288f23b1c2c7a4585ac8c4d520edb544f9e2b2d7b57bb5b9a9e4f9bac36",
+      "raw_bit_span": [
+        64769,
+        67181
+      ],
+      "integrity_type": "Viterbi(K=7)+CCSDS+RS(146,114)"
+    },
+    {
+      "sha256": "a37dd21cc82dcfc782f73533f45e3f88bd4c263c4de24ce6f86631d298fd1ef9",
+      "raw_bit_span": [
+        68609,
+        71021
+      ],
+      "integrity_type": "Viterbi(K=7)+CCSDS+RS(146,114)"
+    },
+    {
+      "sha256": "1e0b5e1e8e6eb85497854ee4c13914bc7ae09f3c972f2c711ad61332ecf16967",
+      "raw_bit_span": [
+        83073,
+        85485
+      ],
+      "integrity_type": "Viterbi(K=7)+CCSDS+RS(146,114)"
+    },
+    {
+      "sha256": "a9a6c23d76c20b2967c74f45d4fe676450a34d8eb71a04d8df7491022dd10bc9",
+      "raw_bit_span": [
+        107005,
+        109417
+      ],
+      "integrity_type": "Viterbi(K=7)+CCSDS+RS(146,114)"
+    },
+    {
+      "sha256": "94ecf4372e4e733074f4cef79e6c6e7305fc82e59c26f40742409e145159a848",
+      "raw_bit_span": [
+        110845,
+        113257
+      ],
+      "integrity_type": "Viterbi(K=7)+CCSDS+RS(146,114)"
+    },
+    {
+      "sha256": "86df62c4acf942c10e13aed7321e5c488a29e5c0b8f3ed81fd5fcd944584cd9e",
+      "raw_bit_span": [
+        114685,
+        117097
+      ],
+      "integrity_type": "Viterbi(K=7)+CCSDS+RS(146,114)"
+    }
+  ],
+  "gate2_passed": true,
+  "gate2_perm_trials": 500,
+  "gate2_rand_trials": 500,
+  "gate2_false_positives": 0,
+  "gate2_empirical_p_upper_bound": 0.000999,
+  "gate3_passed": true,
+  "gate3_mutation_trials": 240,
+  "gate3_corruption_rejection_rate": 1.0
+}

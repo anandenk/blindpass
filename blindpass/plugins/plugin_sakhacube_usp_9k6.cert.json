@@ -1,0 +1,40 @@
+{
+  "passed_all_gates": true,
+  "plugin_meta": {
+    "name": "SPUTNIX_USP_9600bps_Preemph_Viterbi_CCSDS_DualRS255_223",
+    "modulation": "GMSK 9600 bps via Inverse FM De-Emphasis (1 - 0.88 z^-1) + Burst Eye-Lock",
+    "baud_bps": 9600,
+    "sync_word_hex": "5072f64b2d90b1f5",
+    "whitening": "CCSDS 255-bit PRNG (x^8 + x^7 + x^5 + x^3 + 1, seed 0xFF)",
+    "crc": "CCSDS Dual-Basis RS(255,223) 32-root zero-syndrome after K=7 r=1/2 Viterbi",
+    "allows_error_correction": true
+  },
+  "gate1_passed": true,
+  "gate1_verified_frame_count": 2,
+  "gate1_frames": [
+    {
+      "sha256": "3ab1fee03faa1c74a801189a0f1730c4c8226d5919bc58b952d7e6a863ec1f3b",
+      "raw_bit_span": [
+        21329,
+        25537
+      ],
+      "integrity_type": "Viterbi(K=7,r=1/2)+CCSDS-Dual-RS(255,223)"
+    },
+    {
+      "sha256": "b586346cf88be080b3ea29a25c96c074eb31cba5b0138ddd02cf9d9f2855cf24",
+      "raw_bit_span": [
+        29846,
+        34054
+      ],
+      "integrity_type": "Viterbi(K=7,r=1/2)+CCSDS-Dual-RS(255,223)"
+    }
+  ],
+  "gate2_passed": true,
+  "gate2_perm_trials": 500,
+  "gate2_rand_trials": 500,
+  "gate2_false_positives": 0,
+  "gate2_empirical_p_upper_bound": 0.000999,
+  "gate3_passed": true,
+  "gate3_mutation_trials": 32,
+  "gate3_corruption_rejection_rate": 1.0
+}

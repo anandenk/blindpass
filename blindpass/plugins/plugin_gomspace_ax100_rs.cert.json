@@ -1,0 +1,176 @@
+{
+  "passed_all_gates": true,
+  "plugin_meta": {
+    "name": "GomSpace_AX100_Mode5_Golay_CCSDS_RS255_223",
+    "modulation": "FSK/GMSK (1200/2400/4800/9600 bps auto-baud)",
+    "baud_bps": "auto(1200,2400,4800,9600)",
+    "sync_word_hex": "930b51de",
+    "whitening": "CCSDS 131.0-B-3 255-bit additive",
+    "crc": "Shortened RS(255,223) zero-syndrome (t=16B) + optional CSP CRC-32C",
+    "allows_error_correction": true
+  },
+  "gate1_passed": true,
+  "gate1_verified_frame_count": 19,
+  "gate1_frames": [
+    {
+      "sha256": "df8b2088dd65b639f990886956ddc36e9b1e56751ad52ad6930a7a5facfebc6c",
+      "raw_bit_span": [
+        0,
+        448
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "a58baf6df177279969c077449cbea2396184b0287728d0260906420c6ff0465e",
+      "raw_bit_span": [
+        2184,
+        2632
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "57932767be1bea5b79bbf74727829db021b64b7afbf7fe73d927054761b2db24",
+      "raw_bit_span": [
+        4368,
+        5448
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "abdbc2804ab57b2662f1ad804569b89ed43924404b122898313d6d91d6210efe",
+      "raw_bit_span": [
+        5448,
+        6848
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "a67070fa0156e0402ef13cbc0e97695db4432f5e37b4d764242ff374479a5e11",
+      "raw_bit_span": [
+        6848,
+        7656
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "03b5ac2f9a69ade694d918711eb4359bb820f2793c25d2958658cacae18d8b1b",
+      "raw_bit_span": [
+        7656,
+        9360
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "8b675cab1d225294533439ca1c1474f73e93646b450c51b1719c9999f9d7bdce",
+      "raw_bit_span": [
+        9360,
+        10928
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "d589ac46c5cebf4978e92d2747eca20a1632e46bb1e7208a344730a843b90e88",
+      "raw_bit_span": [
+        10928,
+        12912
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "0c4c59040146e7f16c360077c0a87353c7d6efa54e45064f94959f40fe7dbf95",
+      "raw_bit_span": [
+        12912,
+        14840
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "3e60690a1697bfd00f0757c052fcffc15e15f4d9075d2a2822300345a2c12e3c",
+      "raw_bit_span": [
+        14840,
+        16184
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "d66f637bec4397cc5666a371cef1429175e0b4fa0e1e61146bcc1451d40c393c",
+      "raw_bit_span": [
+        22937,
+        24905
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "345bf2a8a659b498f41bc7cb7f3f2d4d46303f8087fce0adba2a79e5db17e211",
+      "raw_bit_span": [
+        24905,
+        26873
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "bce259d1b96734faaf120a87101965882a532f90606a913fb314eed6d1dc7118",
+      "raw_bit_span": [
+        26873,
+        28841
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "268d325962cfe264ac1f8aa6a7fbc14d9c7d62c2feb527e72e41d044e07f1c5d",
+      "raw_bit_span": [
+        29058,
+        31026
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "13ea7f9fe6c023aa4a7d0c2300e2cabeeb996a0de3cf79a724820465ae381e30",
+      "raw_bit_span": [
+        31243,
+        33211
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "0a898df07d94d271589a671f7d3f534daaddfd2e0d750a4f2665e7afb75d257f",
+      "raw_bit_span": [
+        33211,
+        35179
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "aeb6896ecd0881b227bd8f21b35c7454e0c4c83ff501904260a723f22f70d25b",
+      "raw_bit_span": [
+        35179,
+        37147
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "df8b2088dd65b639f990886956ddc36e9b1e56751ad52ad6930a7a5facfebc6c",
+      "raw_bit_span": [
+        37147,
+        37595
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    },
+    {
+      "sha256": "a58baf6df177279969c077449cbea2396184b0287728d0260906420c6ff0465e",
+      "raw_bit_span": [
+        39332,
+        39780
+      ],
+      "integrity_type": "Golay(24,12)+RS(255,223)"
+    }
+  ],
+  "gate2_passed": true,
+  "gate2_perm_trials": 500,
+  "gate2_rand_trials": 500,
+  "gate2_false_positives": 0,
+  "gate2_empirical_p_upper_bound": 0.000999,
+  "gate3_passed": true,
+  "gate3_mutation_trials": 304,
+  "gate3_corruption_rejection_rate": 1.0
+}
