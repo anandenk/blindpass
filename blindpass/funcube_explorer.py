@@ -30,7 +30,6 @@ DEMO = Path(__file__).resolve().parents[1] / "demo"
 COMPARE_PASS = "15410969"
 MAX_SECONDS = 900
 UPLOAD_CACHE = 3
-MAX_UPLOAD_BYTES = 100 * 1024 * 1024
 
 
 class Archive:
@@ -298,9 +297,6 @@ class Handler(BaseHTTPRequestHandler):
         length = self.headers.get("Content-Length", "")
         if suffix not in {".wav", ".ogg"} or not length.isdecimal() or int(length) < 12:
             self.json({"error": "Choose a .wav or .ogg recording."}, HTTPStatus.BAD_REQUEST)
-            return
-        if int(length) > MAX_UPLOAD_BYTES:
-            self.json({"error": "Choose a recording smaller than 100 MiB."}, HTTPStatus.REQUEST_ENTITY_TOO_LARGE)
             return
         self.run_job(lambda: self.receive_audio(name, suffix, int(length)))
 
