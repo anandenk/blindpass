@@ -1,0 +1,200 @@
+{
+  "selection_sha256": "1bf2a59ec154ea57d64cd85a6364784d20556c8389bb6694e73e15007cbb6c44",
+  "cases": [
+    {
+      "id": 10151360,
+      "station": 2015,
+      "input_sha256": {
+        "audio": "a66424670a2adf4070a39e555d304dd01ab3e446ec0de84282b40d5726fa768a",
+        "references": [
+          "563c78009432b1c6d9dd122c3d3197a21e69b034fbcd0b8b2837c79bf1bfe47c"
+        ]
+      },
+      "distinct_references": 1,
+      "decoders": {
+        "Lucky-7": {
+          "distinct_frames": 0,
+          "exact_wire": 0,
+          "exact_payload": 0,
+          "matched_references": [],
+          "missed_references": [
+            "563c78009432b1c6d9dd122c3d3197a21e69b034fbcd0b8b2837c79bf1bfe47c"
+          ],
+          "wire_sha256": []
+        },
+        "Reaktor Hello World": {
+          "distinct_frames": 0,
+          "exact_wire": 0,
+          "exact_payload": 0,
+          "matched_references": [],
+          "missed_references": [
+            "563c78009432b1c6d9dd122c3d3197a21e69b034fbcd0b8b2837c79bf1bfe47c"
+          ],
+          "wire_sha256": []
+        }
+      }
+    },
+    {
+      "id": 10145069,
+      "station": 1710,
+      "input_sha256": {
+        "audio": "2701865666c0f2b920eb56182e20db5aafc2564cf94a854e9d53a24ec0f4e40e",
+        "references": [
+          "a60928623f6d8adf9cc6b65ff1bd3b00b7f29ab119d273086e1fe9ea0caf8795",
+          "37489a8b6954b8aebe502b5c0156d4eb29ac6e4d63e63e0ed649fa9908053a6e",
+          "4664d011c6690ae11e581795108efdca5cc3003d58ada94ab974b82415265dce",
+          "093bb15dce7f53075813f818817c0a1865c93c940804cd7812167b60a3e7005d",
+          "3365e1dbd8dc68978d90b0692d9703a1cd0ba0472d6dfd8b01ce350a7e4b6885",
+          "e340387906dd5a8c3b52ae8e86dfafebde71e19cc190d626688b6428ca6fdf93",
+          "75a71fdd371923b5035430e7d94d512ee37b170ed3af5d0b722d062cd34eac78",
+          "9b39664852a1a550a8113c7c7e7e9acd7b54115b38a31293f9540084f6f6f548",
+          "e91a2fe8b953ba2ff8b27f8311f6bc7e299e65d3b6636459defe63b786b4873c",
+          "0da162fa2bd960bacfe281d9b236b4ecc15b883d2f766a7accb4ee25e4856005",
+          "c023be82f49a35874e40059f3588b5a9a24757db57c5fc797429fb1044593ac3",
+          "dcf9e392d790069c968b81b29114c2b756d9c162260fa6ffdf08c03b672fd30b"
+        ]
+      },
+      "distinct_references": 12,
+      "decoders": {
+        "Lucky-7": {
+          "distinct_frames": 0,
+          "exact_wire": 0,
+          "exact_payload": 0,
+          "matched_references": [],
+          "missed_references": [
+            "093bb15dce7f53075813f818817c0a1865c93c940804cd7812167b60a3e7005d",
+            "0da162fa2bd960bacfe281d9b236b4ecc15b883d2f766a7accb4ee25e4856005",
+            "3365e1dbd8dc68978d90b0692d9703a1cd0ba0472d6dfd8b01ce350a7e4b6885",
+            "37489a8b6954b8aebe502b5c0156d4eb29ac6e4d63e63e0ed649fa9908053a6e",
+            "4664d011c6690ae11e581795108efdca5cc3003d58ada94ab974b82415265dce",
+            "75a71fdd371923b5035430e7d94d512ee37b170ed3af5d0b722d062cd34eac78",
+            "9b39664852a1a550a8113c7c7e7e9acd7b54115b38a31293f9540084f6f6f548",
+            "a60928623f6d8adf9cc6b65ff1bd3b00b7f29ab119d273086e1fe9ea0caf8795",
+            "c023be82f49a35874e40059f3588b5a9a24757db57c5fc797429fb1044593ac3",
+            "dcf9e392d790069c968b81b29114c2b756d9c162260fa6ffdf08c03b672fd30b",
+            "e340387906dd5a8c3b52ae8e86dfafebde71e19cc190d626688b6428ca6fdf93",
+            "e91a2fe8b953ba2ff8b27f8311f6bc7e299e65d3b6636459defe63b786b4873c"
+          ],
+          "wire_sha256": []
+        },
+        "Reaktor Hello World": {
+          "distinct_frames": 0,
+          "exact_wire": 0,
+          "exact_payload": 0,
+          "matched_references": [],
+          "missed_references": [
+            "093bb15dce7f53075813f818817c0a1865c93c940804cd7812167b60a3e7005d",
+            "0da162fa2bd960bacfe281d9b236b4ecc15b883d2f766a7accb4ee25e4856005",
+            "3365e1dbd8dc68978d90b0692d9703a1cd0ba0472d6dfd8b01ce350a7e4b6885",
+            "37489a8b6954b8aebe502b5c0156d4eb29ac6e4d63e63e0ed649fa9908053a6e",
+            "4664d011c6690ae11e581795108efdca5cc3003d58ada94ab974b82415265dce",
+            "75a71fdd371923b5035430e7d94d512ee37b170ed3af5d0b722d062cd34eac78",
+            "9b39664852a1a550a8113c7c7e7e9acd7b54115b38a31293f9540084f6f6f548",
+            "a60928623f6d8adf9cc6b65ff1bd3b00b7f29ab119d273086e1fe9ea0caf8795",
+            "c023be82f49a35874e40059f3588b5a9a24757db57c5fc797429fb1044593ac3",
+            "dcf9e392d790069c968b81b29114c2b756d9c162260fa6ffdf08c03b672fd30b",
+            "e340387906dd5a8c3b52ae8e86dfafebde71e19cc190d626688b6428ca6fdf93",
+            "e91a2fe8b953ba2ff8b27f8311f6bc7e299e65d3b6636459defe63b786b4873c"
+          ],
+          "wire_sha256": []
+        }
+      }
+    },
+    {
+      "id": 8101462,
+      "station": 1466,
+      "input_sha256": {
+        "audio": "438b1e1a9906a33159e4c7de81622021fcb8202551f885ebeabe1f80c0489f76",
+        "references": [
+          "bc9edf53fd86c892cddc62650135b0d6a6e13221a8b24bde887a2d3d404db095",
+          "41f41484b927058cde6d5df3d12a1f29fdb149b025b667913140616adc76ba67",
+          "2b794b636a74837bebf13ba82e71c538abdaaba0cd12a4f3e95aabaff4b42633",
+          "50eadf009ea50b5ccf337f7d117ddeac8a58279e6281aef556da88d5547a3ca8",
+          "8610c3690b0eff266fe173612217ce64c62d49dd359c2320abfda091018423c7"
+        ]
+      },
+      "distinct_references": 5,
+      "decoders": {
+        "Lucky-7": {
+          "distinct_frames": 0,
+          "exact_wire": 0,
+          "exact_payload": 0,
+          "matched_references": [],
+          "missed_references": [
+            "2b794b636a74837bebf13ba82e71c538abdaaba0cd12a4f3e95aabaff4b42633",
+            "41f41484b927058cde6d5df3d12a1f29fdb149b025b667913140616adc76ba67",
+            "50eadf009ea50b5ccf337f7d117ddeac8a58279e6281aef556da88d5547a3ca8",
+            "8610c3690b0eff266fe173612217ce64c62d49dd359c2320abfda091018423c7",
+            "bc9edf53fd86c892cddc62650135b0d6a6e13221a8b24bde887a2d3d404db095"
+          ],
+          "wire_sha256": []
+        },
+        "Reaktor Hello World": {
+          "distinct_frames": 6,
+          "exact_wire": 0,
+          "exact_payload": 5,
+          "matched_references": [
+            "2b794b636a74837bebf13ba82e71c538abdaaba0cd12a4f3e95aabaff4b42633",
+            "41f41484b927058cde6d5df3d12a1f29fdb149b025b667913140616adc76ba67",
+            "50eadf009ea50b5ccf337f7d117ddeac8a58279e6281aef556da88d5547a3ca8",
+            "8610c3690b0eff266fe173612217ce64c62d49dd359c2320abfda091018423c7",
+            "bc9edf53fd86c892cddc62650135b0d6a6e13221a8b24bde887a2d3d404db095"
+          ],
+          "missed_references": [],
+          "wire_sha256": [
+            "824c81f6e4a1fecf72f5d5654a271df524bd29906f875787ccff21605f314cff",
+            "8492aa4284b076ce16ae8ba365eb13577eeefa15786d2bd1d5dca71b5fd3b2ca",
+            "8546873c88189b4a7a46e1fb77e6d4bc58013be772ecd90dccd7754bd702d769",
+            "bad1ebf9bfcf837464b4092b95897884599344d2b9c929ee8b5ff2a15a8c2d4a",
+            "da0ad5c29d7d07c900a1027134e6ad3484770f1022944c041e3355e93a5298a4",
+            "dea0df821d6636fef0b3c7df411fefe22793a9e078286c47cf80ce88c05d0004"
+          ]
+        }
+      }
+    },
+    {
+      "id": 8098301,
+      "station": 2134,
+      "input_sha256": {
+        "audio": "47b1350cc1dcddf7c3a0825a048c743cd0664853fbb5fb79105f38d029692d2d",
+        "references": [
+          "e0104c6c78f89e838dd90269499edc3e127b20a4154c996620d82f418b3ff231",
+          "209b0db44747d5ba45f4ff66d1580a1e42c7a916f9f8d11d1ecbc7d9f1260e6b",
+          "f40c603912dd0c3cad7ea55dbbcfb20eb68e305e28be9f8711e798c248a207aa"
+        ]
+      },
+      "distinct_references": 3,
+      "decoders": {
+        "Lucky-7": {
+          "distinct_frames": 0,
+          "exact_wire": 0,
+          "exact_payload": 0,
+          "matched_references": [],
+          "missed_references": [
+            "209b0db44747d5ba45f4ff66d1580a1e42c7a916f9f8d11d1ecbc7d9f1260e6b",
+            "e0104c6c78f89e838dd90269499edc3e127b20a4154c996620d82f418b3ff231",
+            "f40c603912dd0c3cad7ea55dbbcfb20eb68e305e28be9f8711e798c248a207aa"
+          ],
+          "wire_sha256": []
+        },
+        "Reaktor Hello World": {
+          "distinct_frames": 4,
+          "exact_wire": 0,
+          "exact_payload": 3,
+          "matched_references": [
+            "209b0db44747d5ba45f4ff66d1580a1e42c7a916f9f8d11d1ecbc7d9f1260e6b",
+            "e0104c6c78f89e838dd90269499edc3e127b20a4154c996620d82f418b3ff231",
+            "f40c603912dd0c3cad7ea55dbbcfb20eb68e305e28be9f8711e798c248a207aa"
+          ],
+          "missed_references": [],
+          "wire_sha256": [
+            "0baceea8a271cf588c0a21570c2af4b15f84d1080457bb357e72054937580a7b",
+            "666e4cfb1f752b9abe4b5766211001eda9a6844632c354cbd90a4f6721895138",
+            "f424bd643c0ee8d51c7f6b1e000f88e48b54edc1be9d8fe7db83718bcc100af1",
+            "f46e51a9a76bbd80db96110ad935fba81906bc2404f665c8088eefbd911a09d8"
+          ]
+        }
+      }
+    }
+  ]
+}

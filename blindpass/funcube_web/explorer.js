@@ -1,4 +1,6 @@
 const byId = (id) => document.getElementById(id);
+const savedElement = byId('saved-replay');
+const savedReplay = savedElement ? JSON.parse(savedElement.textContent) : null;
 const canvas = byId('waterfall');
 const context = canvas.getContext('2d', { alpha: false });
 const audio = byId('audio');
@@ -74,7 +76,7 @@ async function loadJson(url, options) {
   return result;
 }
 
-async function openPass(url, options, label) {
+async function openPass(load, label) {
   if (state.pending) return false;
   audio.pause();
   state.pending = true;
@@ -82,7 +84,7 @@ async function openPass(url, options, label) {
   updateControls();
   showMessage(label);
   try {
-    const result = await loadJson(url, options);
+    const result = await load();
     const image = new Image();
     image.src = result.media.plot;
     await image.decode();
@@ -102,7 +104,8 @@ async function openPass(url, options, label) {
 }
 
 function openArchive(id) {
-  return openPass('/api/passes/' + encodeURIComponent(id), undefined, 'Listening for satellite messages…');
+  if (savedReplay) return openPass(() => savedReplay.recordings[id], 'Opening saved recording…');
+  return openPass(() => loadJson('/api/passes/' + encodeURIComponent(id)), 'Listening for satellite messages…');
 }
 
 function setPass(pass, image) {
@@ -127,7 +130,7 @@ function setPass(pass, image) {
   byId('comparison').hidden = info.id !== state.compare || pass.historicCount === null;
   put('frozen-count', pass.historicCount ?? '—');
   put('current-count', pass.packets.length);
-  put('compare-reference', 'Both versions listened to the same recording. The current version matched '
+  put('compare-reference', 'The archived run missed the signal near 11.6 kHz. After carrier and timing changes, BlindPass matched '
     + pass.stationMatches + ' of the ' + pass.stationCount + ' messages that the recording station published.');
   byId('compare-link').hidden = !state.catalog.some((entry) => entry.id === state.compare) || info.id === state.compare;
   selectReceiver(false);
@@ -780,15 +783,19 @@ byId('upload').addEventListener('change', (event) => {
 });
 async function uploadFile(file) {
   if (!/\.(wav|ogg)$/i.test(file.name)) return showMessage('Choose a .wav or .ogg recording.', true);
-  return openPass('/api/decode', {
+  return openPass(() => loadJson('/api/decode', {
     method: 'POST',
     headers: { 'X-Audio-Name': encodeURIComponent(file.name), 'Content-Type': 'application/octet-stream' },
     body: file,
-  }, 'Listening for satellite messages in ' + file.name + '…');
+  }), 'Listening for satellite messages in ' + file.name + '…');
 }
 window.addEventListener('dragover', (event) => {
   if (!event.dataTransfer?.types.includes('Files')) return;
   event.preventDefault();
+  if (savedReplay) {
+    event.dataTransfer.dropEffect = 'none';
+    return;
+  }
   event.dataTransfer.dropEffect = state.pending ? 'none' : 'copy';
   byId('drop-target').hidden = state.pending;
 });
@@ -799,12 +806,16 @@ window.addEventListener('drop', (event) => {
   if (!event.dataTransfer?.types.includes('Files')) return;
   event.preventDefault();
   byId('drop-target').hidden = true;
-  if (!state.pending && event.dataTransfer.files.length) uploadFile(event.dataTransfer.files[0]);
+  if (!savedReplay && !state.pending && event.dataTransfer.files.length) uploadFile(event.dataTransfer.files[0]);
 });
 
 updateControls();
 try {
-  const { passes, compare } = await loadJson('/api/passes');
+  if (savedReplay) {
+    byId('upload-button').hidden = true;
+    byId('replay-label').hidden = false;
+  }
+  const { passes, compare } = savedReplay || await loadJson('/api/passes');
   Object.assign(state, { catalog: passes, compare });
   fillPasses();
   if (passes.length) {

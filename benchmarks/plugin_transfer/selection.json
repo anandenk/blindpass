@@ -1,0 +1,82 @@
+{
+  "locked_utc": "2026-11-26T19:04:23.676813+00:00",
+  "selection": "First two distinct stations with non-overlapping intervals, archives and station packets, in descending UTC start order from the first API page for August 29 through September 1 of 2024 (Lucky-7) or 2023 (Reaktor Hello World). No substitutions after selection. Archive availability is a separate outcome.",
+  "scoring": "Per pass, compare distinct 256-or-other-length exact station byte strings to complete receiver frames and separately to the protocol-defined payload. Lucky-7 removes two CRC bytes. Reaktor removes one checked length byte and two CRC bytes. No offset fitting, prefix matches or shared denominators across passes.",
+  "receiver": "Run the frozen registered receiver plugins for both families on every neutral recording. No receiver-side use of observation metadata, references or spacecraft ID. This measures transfer, not discovery.",
+  "cases": [
+    {
+      "spacecraft": "Lucky-7",
+      "id": 10151360,
+      "station": 2015,
+      "station_name": "Drachten",
+      "start": "2024-08-31T16:09:03Z",
+      "end": "2024-08-31T16:14:58Z",
+      "audio": "https://archive.org/download/satnogs-observations-010150001-010160000/satnogs-observations-010151001-010152000.zip/satnogs_10151360_2024-08-31T16-09-03.ogg",
+      "references": [
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2024/8/31/16/10151360/data_10151360_2024-08-31T16-10-56_g0"
+      ]
+    },
+    {
+      "spacecraft": "Lucky-7",
+      "id": 10145069,
+      "station": 1710,
+      "station_name": "EU1AEM",
+      "start": "2024-08-31T14:35:46Z",
+      "end": "2024-08-31T14:40:08Z",
+      "audio": "https://archive.org/download/satnogs-observations-010140001-010150000/satnogs-observations-010145001-010146000.zip/satnogs_10145069_2024-08-31T14-35-46.ogg",
+      "references": [
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2024/8/31/14/10145069/data_10145069_2024-08-31T14-39-34_g0",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2024/8/31/14/10145069/data_10145069_2024-08-31T14-39-14_g0",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2024/8/31/14/10145069/data_10145069_2024-08-31T14-38-54_g0",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2024/8/31/14/10145069/data_10145069_2024-08-31T14-38-33_g0",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2024/8/31/14/10145069/data_10145069_2024-08-31T14-38-13_g0",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2024/8/31/14/10145069/data_10145069_2024-08-31T14-37-53_g0",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2024/8/31/14/10145069/data_10145069_2024-08-31T14-37-33_g0",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2024/8/31/14/10145069/data_10145069_2024-08-31T14-37-13_g0",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2024/8/31/14/10145069/data_10145069_2024-08-31T14-36-52_g0",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2024/8/31/14/10145069/data_10145069_2024-08-31T14-36-32_g0",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2024/8/31/14/10145069/data_10145069_2024-08-31T14-36-12_g0",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2024/8/31/14/10145069/data_10145069_2024-08-31T14-35-52_g0"
+      ]
+    },
+    {
+      "spacecraft": "Reaktor Hello World",
+      "id": 8101462,
+      "station": 1466,
+      "station_name": "PE0SAT-12",
+      "start": "2023-08-31T11:57:54Z",
+      "end": "2023-08-31T12:00:54Z",
+      "audio": "https://archive.org/download/satnogs-observations-008100001-008110000/satnogs-observations-008101001-008102000.zip/satnogs_8101462_2023-08-31T11-57-54.ogg",
+      "references": [
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2023/8/31/11/8101462/data_8101462_2023-08-31T11-59-55_g1",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2023/8/31/11/8101462/data_8101462_2023-08-31T11-59-55_g0",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2023/8/31/11/8101462/data_8101462_2023-08-31T11-59-25_g0",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2023/8/31/11/8101462/data_8101462_2023-08-31T11-58-54_g1",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2023/8/31/11/8101462/data_8101462_2023-08-31T11-58-54_g0"
+      ]
+    },
+    {
+      "spacecraft": "Reaktor Hello World",
+      "id": 8098301,
+      "station": 2134,
+      "station_name": "MAUSyagi",
+      "start": "2023-08-30T19:13:00Z",
+      "end": "2023-08-30T19:16:00Z",
+      "audio": "https://archive.org/download/satnogs-observations-008090001-008100000/satnogs-observations-008098001-008099000.zip/satnogs_8098301_2023-08-30T19-13-00.ogg",
+      "references": [
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2023/8/30/19/8098301/data_8098301_2023-08-30T19-14-36_g0",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2023/8/30/19/8098301/data_8098301_2023-08-30T19-15-07_g0",
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2023/8/30/19/8098301/data_8098301_2023-08-30T19-14-36_g1"
+      ]
+    }
+  ],
+  "receiver_sha256": {
+    "synthesizer.py": "d56789318d99f828a8a63e77867f85e0b2291e25f9df5f558d9a7bd446f95e1c",
+    "plugin_verifier.py": "14b5b94b609bc6e0d0da788ebab1cca60005f33a268c4b8eeb4d05d30e97f0d3",
+    "fastdsp.py": "f9daa03afd51794c1937442f29c9ca5bb88cb59220d04eebcd9abebedb37833f",
+    "native/_fastdsp.c": "84909f7d0a514b4a7599d1fc323787532b4c2255edd322e0f23be70724d0d341",
+    "triage.py": "3409bc9ee066d7383512229cb2468be146e8958a5b2edf76cb80b03994e3a3c2",
+    "plugins/plugin_ti_cc112x_pn9_crc16.py": "dfb6d98930f6294413d98538617d2801c3fe4e1768a46046ab1d0023474bb7dc",
+    "plugins/plugin_si446x_4k8_pn9_offset8_crc16.py": "1886b94911ec7f63665d2dc96bdb3c45738348c2283663159749fe6d63f4488d"
+  }
+}

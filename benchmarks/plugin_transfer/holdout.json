@@ -1,0 +1,30 @@
+{
+  "locked_utc": "2026-11-26T19:06:23.113222+00:00",
+  "rule": "Same metadata pages as first selection. Take up to two additional passes per spacecraft, newest first, each from a different station and disjoint in clock time from all earlier selected passes for that spacecraft. Fixed before accessing their audio or packet bytes. Use the baseline scoring rules.",
+  "cases": [
+    {
+      "spacecraft": "Lucky-7",
+      "id": 10148004,
+      "station": 2173,
+      "station_name": "PE0SAT-21",
+      "start": "2024-08-31T05:39:20Z",
+      "end": "2024-08-31T05:43:52Z",
+      "audio": "https://archive.org/download/satnogs-observations-010140001-010150000/satnogs-observations-010148001-010149000.zip/satnogs_10148004_2024-08-31T05-39-20.ogg",
+      "references": [
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2024/8/31/5/10148004/data_10148004_2024-08-31T05-40-53_g0"
+      ]
+    },
+    {
+      "spacecraft": "Reaktor Hello World",
+      "id": 8096589,
+      "station": 431,
+      "station_name": "PE0SAT-11",
+      "start": "2023-08-30T11:31:01Z",
+      "end": "2023-08-30T11:35:19Z",
+      "audio": "https://archive.org/download/satnogs-observations-008090001-008100000/satnogs-observations-008096001-008097000.zip/satnogs_8096589_2023-08-30T11-31-01.ogg",
+      "references": [
+        "https://s3.eu-central-1.wasabisys.com/satnogs-network/data_obs/2023/8/30/11/8096589/data_8096589_2023-08-30T11-32-16_g0"
+      ]
+    }
+  ]
+}

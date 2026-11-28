@@ -1,0 +1,71 @@
+{
+  "selection_sha256": "8ef49f85d413d8d91511d6249ae12985062ee0a252dec4d84665f65e04d104a3",
+  "cases": [
+    {
+      "id": 10148004,
+      "station": 2173,
+      "input_sha256": {
+        "audio": "122e474c1990e69ad4342652fba17b0fdbaf7ed1373cbb99e586bb29588d462c",
+        "references": [
+          "7b640b64cb51f316bd77ebc329694645053f4a5f3ebe0239d84ba442238aabed"
+        ]
+      },
+      "distinct_references": 1,
+      "decoders": {
+        "Lucky-7": {
+          "distinct_frames": 0,
+          "exact_wire": 0,
+          "exact_payload": 0,
+          "matched_references": [],
+          "missed_references": [
+            "7b640b64cb51f316bd77ebc329694645053f4a5f3ebe0239d84ba442238aabed"
+          ],
+          "wire_sha256": []
+        },
+        "Reaktor Hello World": {
+          "distinct_frames": 0,
+          "exact_wire": 0,
+          "exact_payload": 0,
+          "matched_references": [],
+          "missed_references": [
+            "7b640b64cb51f316bd77ebc329694645053f4a5f3ebe0239d84ba442238aabed"
+          ],
+          "wire_sha256": []
+        }
+      }
+    },
+    {
+      "id": 8096589,
+      "station": 431,
+      "input_sha256": {
+        "audio": "0267ffca53b18b0db0af438d439506c66a4819e3ade5e8942374a963726091c8",
+        "references": [
+          "3f8fc910b8dc851fa5c44c7a658abf41b9930031da0d7c174ea6e23eeae0ba9e"
+        ]
+      },
+      "distinct_references": 1,
+      "decoders": {
+        "Lucky-7": {
+          "distinct_frames": 0,
+          "exact_wire": 0,
+          "exact_payload": 0,
+          "matched_references": [],
+          "missed_references": [
+            "3f8fc910b8dc851fa5c44c7a658abf41b9930031da0d7c174ea6e23eeae0ba9e"
+          ],
+          "wire_sha256": []
+        },
+        "Reaktor Hello World": {
+          "distinct_frames": 0,
+          "exact_wire": 0,
+          "exact_payload": 0,
+          "matched_references": [],
+          "missed_references": [
+            "3f8fc910b8dc851fa5c44c7a658abf41b9930031da0d7c174ea6e23eeae0ba9e"
+          ],
+          "wire_sha256": []
+        }
+      }
+    }
+  ]
+}

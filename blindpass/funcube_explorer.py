@@ -42,6 +42,15 @@ class Archive:
     def catalog(self):
         return [entry["info"] for entry in self.index.values()]
 
+    def replay(self, ident, target):
+        entry = self.index[ident]
+        source = self.directory / entry["audio"]
+        with source.open("rb") as audio:
+            if sha256_digest(audio) != entry["sha256"]:
+                raise ValueError("The saved audio no longer matches its archived checksum.")
+        with plugin_audio_path(str(source)) as wav:
+            return decode_pass(wav, entry["info"], target, self.references(entry))
+
     def references(self, entry):
         station = {sha256(bytes.fromhex(packet)).hexdigest(): packet for packet in entry["station_packets"]}
         return station, entry["other_stations"], entry["historic_count"], entry["info"]["stationId"], entry["evidence"]
@@ -137,34 +146,33 @@ class Explorer(ThreadingHTTPServer):
         self.assets = Lock()
         super().__init__(("127.0.0.1", port), Handler)
 
-    def process(self, source, info, refs):
-        target = self.workspace / info["id"]
-        target.mkdir(exist_ok=True)
-        with plugin_audio_path(str(source)) as wav:
-            result = decode_pass(wav, info, target, refs)
-        with self.assets:
-            self.cache[info["id"]] = result
-        return result
-
     def replay(self, ident):
         if ident in self.cache:
             return self.cache[ident]
-        entry = self.archive.index[ident]
-        source = self.archive.directory / entry["audio"]
-        with source.open("rb") as audio:
-            if sha256_digest(audio) != entry["sha256"]:
-                raise ValueError("The saved audio no longer matches its archived checksum.")
-        return self.process(source, entry["info"], self.archive.references(entry))
+        target = self.workspace / ident
+        target.mkdir(exist_ok=True)
+        try:
+            result = self.archive.replay(ident, target)
+        except Exception:
+            shutil.rmtree(target, ignore_errors=True)
+            raise
+        with self.assets:
+            self.cache[ident] = result
+        return result
 
     def upload(self, source, name):
         ident = uuid4().hex
         info = {"id": ident, "title": name, "group": "Local recording"}
+        target = self.workspace / ident
+        target.mkdir()
         try:
-            result = self.process(source, info, ({}, {}, None, None, {}))
+            with plugin_audio_path(str(source)) as wav:
+                result = decode_pass(wav, info, target, ({}, {}, None, None, {}))
         except Exception:
-            shutil.rmtree(self.workspace / ident, ignore_errors=True)
+            shutil.rmtree(target, ignore_errors=True)
             raise
         with self.assets:
+            self.cache[ident] = result
             self.uploads[ident] = None
             if len(self.uploads) > UPLOAD_CACHE:
                 oldest, _ = self.uploads.popitem(last=False)

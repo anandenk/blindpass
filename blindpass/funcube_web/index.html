@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>A message from space · BlindPass</title>
+  <title>FUNcube-1 Pass Explorer · BlindPass</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/explorer.css">
   <script type="module" src="/explorer.js"></script>
@@ -28,6 +28,7 @@
       <div class="wordmark"><img src="/favicon.svg" width="34" height="34" alt=""><span>BlindPass</span><span class="brand-detail">Pass Explorer</span></div>
       <button type="button" class="button upload-button" id="upload-button"><svg><use href="#i-upload"/></svg> Open recording</button>
       <input type="file" id="upload" accept=".wav,.ogg" hidden>
+      <span id="replay-label" hidden>Saved receiver output</span>
     </div>
   </header>
 
@@ -36,12 +37,13 @@
       <div>
         <div class="mission-id"><span></span> FUNcube-1 satellite</div>
         <h1 id="title">A message from space</h1>
-        <p class="subtitle">FUNcube-1 is a small satellite that sends radio messages about how it’s doing. Hear what a station on Earth recorded, then see the readings BlindPass recovered from that sound.</p>
+        <p class="subtitle">Listen to a FUNcube-1 satellite pass, read the spacecraft telemetry, and compare the recovered bytes with copies published by ground stations.</p>
       </div>
       <div class="pass-control">
         <label for="passes">Choose a recording</label>
         <div class="select-wrap"><select id="passes" disabled><option>Loading recordings…</option></select><svg><use href="#i-chevron"/></svg></div>
         <div class="pass-meta"><span id="pass-station"></span><a id="pass-source" href="/" target="_blank" rel="noopener" hidden>Original recording <svg aria-hidden="true"><use href="#i-link"/></svg></a></div>
+        <button type="button" id="compare-link" class="button" hidden>See what improved <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
       </div>
     </section>
 
@@ -165,11 +167,11 @@
     </div>
 
     <section class="records" aria-labelledby="list-title">
-      <div class="records-heading"><div><h2 id="list-title">All recovered messages</h2><p id="record-stats">Choose a message to read it and find it on the chart.</p></div><button type="button" id="compare-link" class="button" hidden>See what improved <svg aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+      <div class="records-heading"><div><h2 id="list-title">All recovered messages</h2><p id="record-stats">Choose a message to read it and find it on the chart.</p></div></div>
       <div class="record-scroll"><table><thead><tr><th scope="col">Message</th><th scope="col">When it started</th><th scope="col">How it was checked</th></tr></thead><tbody id="packet-rows"></tbody></table><p id="list-empty" class="list-empty">Loading messages…</p></div>
     </section>
 
-    <footer><span>BlindPass / FUNcube-1 receiver</span><span>Local analysis · WAV or Ogg</span></footer>
+    <footer><span>BlindPass / FUNcube-1 receiver</span><span>Demo recordings by DL7NDR VHF+UHF and EU1AEM. Recordings, plots and station data from <a href="https://network.satnogs.org/">SatNOGS contributors</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></footer>
   </main>
 
   <div id="drop-target" class="drop-target" hidden>

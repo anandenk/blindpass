@@ -325,7 +325,9 @@ def analyze_and_crack_file(audio_path, hint_baud=None, hint_bpsk_fc=None):
     # 3. Execute all 3-gate-certified dynamically synthesized plugins in `blindpass/plugins/`
     from .synthesizer import run_registered_plugins
     from .cw_morse import decode_spacecraft_cw_morse
+    from .cc11xx_bursts import supplement
     plugin_hits = run_registered_plugins(audio_path)
+    supplement(plugin_hits, x, fs)
     for hit in plugin_hits:
         for fr in hit["frames"]:
             results["verified_packets"].append({

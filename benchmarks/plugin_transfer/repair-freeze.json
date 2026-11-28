@@ -1,0 +1,8 @@
+{
+  "frozen_utc": "2026-11-26T19:08:58.450679+00:00",
+  "holdout_sha256": "8ef49f85d413d8d91511d6249ae12985062ee0a252dec4d84665f65e04d104a3",
+  "receiver_sha256": {
+    "cc11xx_bursts.py": "52e124a09bb1529c70c57d06fd26c853cc8f3b609aab86c66b31d48f4b80292b",
+    "demod_and_crack.py": "bc761db3e86e0862b42b8c11f4c632cc3d54eafdb1a95b380161e217801a12e0"
+  }
+}

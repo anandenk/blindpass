@@ -1,6 +1,6 @@
 # FUNcube-1 demo data and validation
 
-The included recordings come from two SatNOGS ground stations. The Pass Explorer checks each recording's SHA-256 before decoding it and compares complete 256-byte payloads. The demo manifest includes the source audio URLs, station packet bytes, and matching packets from overlapping observations.
+The included recordings come from two SatNOGS ground stations. The local receiver checks each recording's SHA-256 before decoding it and compares complete 256-byte payloads. Open the FUNcube case study inside the [standalone project demo](BlindPass.html#funcube) to inspect the saved results alongside the original audio and signal plots. The [manifest](manifest.json) lists source audio URLs, station packet bytes and matching packets from overlapping observations.
 
 | Recording | Source station | Result |
 | --- | --- | --- |
@@ -8,6 +8,21 @@ The included recordings come from two SatNOGS ground stations. The Pass Explorer
 | [15410969](https://network.satnogs.org/observations/15410969/) | EU1AEM (2202) | 84/84 published packets recovered. The archived earlier BlindPass run reported zero. |
 
 The first frame in recording 15398104 has 4,859 observed symbols and 341 leading erasures. The decoded packet hash is `e82d103f913a7e71ab9fe919a9dd4555606ab9c4969e5101cc1da20ad29c5270`. Two stations published identical bytes during overlapping passes. [Observation 15390636, station 2192](https://network.satnogs.org/observations/15390636/) · [Observation 15390643, station 5296](https://network.satnogs.org/observations/15390643/)
+
+## Explore the two recordings
+
+| Recording | What to try |
+| --- | --- |
+| **Recovered from a partial recording** | Select **Listen to this message** to hear the start of the recording. Select **See how we checked**, then **Show the messages side by side** to inspect the recovered bytes and the station copy. |
+| **Older vs. current BlindPass** | Select **See what improved**, then switch between **Older version** and **Current version**. The first receiver found zero packets. The revised receiver recovered all 84 packets the station published. |
+
+## Why the earlier receiver missed packets
+
+The zero-packet recording held a clue. The signal was near 11.6 kHz, outside the earlier receiver’s usual search range. An independent decoder, gr-satellites, recovered all 84 reference packets when tuned to 12 kHz. Widening BlindPass’s search and improving symbol timing recovered the same 84 packets. This recording served as a development case.
+
+The partially recorded message exposed a different failure. The decoder originally looked for complete 5,200-symbol frames. For an edge frame it now gives missing symbols zero weight and uses the error-correction information in the recorded portion. In this case, 4,859 symbols were available and 341 were missing. The recording, both corroborating station observations and the packet hash are in the [demo evidence](manifest.json).
+
+On six recordings reserved before testing, a frozen version matched all **88 station packets** and all **168 packets from an independent receiver**. Those groups overlap. The six recordings later informed further improvements, including the edge-frame repair. The [seven-recording evaluation](#seven-recording-evaluation) gives per-pass results and distinguishes independent corroboration from checks that reuse BlindPass’s symbol estimates.
 
 ## Seven-recording evaluation
 

@@ -1,5 +1,3 @@
-/* Hallmark · atmospheric Midnight · guided replay with an asymmetric workbench
-   Pre-emit critique: P5 H5 E5 S5 R4 V4 */
 :root {
   color-scheme: dark;
   --font-ui: 'Avenir Next', Avenir, 'Segoe UI', sans-serif;
@@ -50,6 +48,8 @@ button svg, a svg, .select-wrap svg { height: 17px; width: 17px; flex: none; str
 .button { padding: 0 12px; font-size: 12px; font-weight: 650; }
 .button:enabled:hover, .icon-button:enabled:hover { background: var(--raised); border-color: var(--subtle); }
 .upload-button { color: var(--mint); }
+#replay-label { color: var(--muted); font-size: 12px; }
+#compare-link { margin-top: 8px; }
 .masthead { display: grid; grid-template-columns: minmax(0, 1fr) minmax(250px, 345px); gap: 24px; align-items: end; padding: 27px 0 24px; }
 .mission-id { display: flex; align-items: center; gap: 9px; color: var(--mint); font: 500 11px/1 var(--font-data); letter-spacing: .075em; }
 .mission-id span:first-child { width: 7px; height: 7px; border-radius: 50%; background: var(--mint); }

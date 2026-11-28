@@ -9,9 +9,10 @@ from scipy import signal
 
 PROTO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROTO))
-from blindpass.concatenated_fec import design_rrc_taps, load_wav_signal
+from blindpass.concatenated_fec import design_rrc_taps
 from blindpass.funcube import funcube_soft_symbols
 from blindpass.plugins.plugin_ao40_funcube_viterbi_rs import decode_soft
+from blindpass.triage import load_audio_mono
 
 
 class TestFuncubeReceiver(unittest.TestCase):
@@ -50,11 +51,13 @@ class TestFuncubeReceiver(unittest.TestCase):
                          "b558e66b61d25e0c6a88f34ae7a88239dece763818acb4b3976dea1e0a29e00f")
         self.assertEqual(packet["decoded_summary"]["reliability_weighting"], "squared")
 
-    @unittest.skipUnless((PROTO / "live_samples/ao73_bpsk.wav").is_file(), "requires local AO-73 control audio")
     def test_clipped_control_frame_preserves_payload_and_observed_span(self):
-        audio, fs = load_wav_signal(str(PROTO / "live_samples" / "ao73_bpsk.wav"))
+        # The first six seconds contain one complete station-referenced frame.
+        audio, fs = load_audio_mono(str(PROTO / "demo/15410969.ogg"), max_seconds=6.2)
         symbols = funcube_soft_symbols(audio, fs)
         (full,) = decode_soft(symbols)
+        self.assertEqual(hashlib.sha256(bytes.fromhex(full["frame_bytes_hex"])).hexdigest(),
+                         "d7798fa19afd969472f0b7b2395740757d237a768ab890a9059598080e5b56a5")
         start, end = full["raw_bit_span"]
         self.assertNotIn("untrimmed_symbol_offset", full["decoded_summary"])
         for clip_leading, clip_trailing in ((341, 0), (0, 341), (325, 325)):
